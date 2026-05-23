@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="SectionLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">14dp</item>
+        <item name="android:textColor">@color/text_main</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="EmeraldSeek" parent="Widget.AppCompat.SeekBar">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:progressTint">@color/emerald</item>
+        <item name="android:thumbTint">@color/emerald</item>
+        <item name="android:progressBackgroundTint">@color/emerald_dim</item>
+    </style>
+</resources>

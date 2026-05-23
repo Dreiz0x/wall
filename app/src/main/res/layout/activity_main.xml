@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/obsidian"
+    android:fillViewport="true"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="48dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/header_main"
+            android:textColor="@color/cold_white"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="@string/subheader"
+            android:textColor="@color/emerald"
+            android:textSize="13sp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="12dp"
+            android:background="@color/emerald_dim"
+            android:alpha="0.4" />
+
+        <!-- Modo -->
+        <TextView style="@style/SectionLabel"
+            android:text="@string/title_performance" />
+        <RadioGroup
+            android:id="@+id/modeGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <RadioButton android:id="@+id/modeLow"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:buttonTint="@color/emerald" android:textColor="@color/text_main"
+                android:text="@string/mode_low" />
+            <RadioButton android:id="@+id/modeMedium"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:buttonTint="@color/emerald" android:textColor="@color/text_main"
+                android:text="@string/mode_medium" />
+            <RadioButton android:id="@+id/modeUltra"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:buttonTint="@color/emerald" android:textColor="@color/text_main"
+                android:text="@string/mode_ultra" />
+        </RadioGroup>
+
+        <!-- FPS -->
+        <TextView android:id="@+id/lblFps" style="@style/SectionLabel" android:text="FPS: 30" />
+        <SeekBar android:id="@+id/seekFps" style="@style/EmeraldSeek" />
+
+        <!-- Particles -->
+        <TextView android:id="@+id/lblParticles" style="@style/SectionLabel" android:text="@string/title_particles" />
+        <SeekBar android:id="@+id/seekParticles" style="@style/EmeraldSeek" />
+
+        <!-- Orbital -->
+        <TextView android:id="@+id/lblOrbital" style="@style/SectionLabel" android:text="@string/title_orbital_speed" />
+        <SeekBar android:id="@+id/seekOrbital" style="@style/EmeraldSeek" />
+
+        <!-- Halo -->
+        <TextView android:id="@+id/lblHalo" style="@style/SectionLabel" android:text="@string/title_halo" />
+        <SeekBar android:id="@+id/seekHalo" style="@style/EmeraldSeek" />
+
+        <!-- Pulse -->
+        <TextView android:id="@+id/lblPulse" style="@style/SectionLabel" android:text="@string/title_pulse" />
+        <SeekBar android:id="@+id/seekPulse" style="@style/EmeraldSeek" />
+
+        <!-- Flash -->
+        <TextView android:id="@+id/lblFlash" style="@style/SectionLabel" android:text="@string/title_flash" />
+        <SeekBar android:id="@+id/seekFlash" style="@style/EmeraldSeek" />
+
+        <!-- Glyph side -->
+        <TextView style="@style/SectionLabel" android:text="@string/title_glyph_side" />
+        <RadioGroup
+            android:id="@+id/glyphGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <RadioButton android:id="@+id/glyphOff"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:buttonTint="@color/emerald" android:textColor="@color/text_main"
+                android:text="@string/side_off" />
+            <RadioButton android:id="@+id/glyphLeft"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:buttonTint="@color/emerald" android:textColor="@color/text_main"
+                android:text="@string/side_left" />
+            <RadioButton android:id="@+id/glyphRight"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:buttonTint="@color/emerald" android:textColor="@color/text_main"
+                android:text="@string/side_right" />
+        </RadioGroup>
+
+        <!-- Glyph opacity -->
+        <TextView android:id="@+id/lblGlyphOpacity" style="@style/SectionLabel" android:text="@string/title_glyph_opacity" />
+        <SeekBar android:id="@+id/seekGlyphOpacity" style="@style/EmeraldSeek" />
+
+        <!-- Glyph speed -->
+        <TextView android:id="@+id/lblGlyphSpeed" style="@style/SectionLabel" android:text="@string/title_glyph_speed" />
+        <SeekBar android:id="@+id/seekGlyphSpeed" style="@style/EmeraldSeek" />
+
+        <!-- Glyph density -->
+        <TextView android:id="@+id/lblGlyphDensity" style="@style/SectionLabel" android:text="@string/title_glyph_density" />
+        <SeekBar android:id="@+id/seekGlyphDensity" style="@style/EmeraldSeek" />
+
+        <!-- Fog -->
+        <TextView android:id="@+id/lblFog" style="@style/SectionLabel" android:text="@string/title_fog" />
+        <SeekBar android:id="@+id/seekFog" style="@style/EmeraldSeek" />
+
+        <!-- Touch -->
+        <TextView android:id="@+id/lblTouch" style="@style/SectionLabel" android:text="@string/title_touch" />
+        <SeekBar android:id="@+id/seekTouch" style="@style/EmeraldSeek" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="20dp"
+            android:background="@color/emerald_dim"
+            android:alpha="0.4" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnApply"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="@string/apply_wallpaper"
+            android:textColor="@color/obsidian"
+            app:backgroundTint="@color/emerald"
+            app:cornerRadius="14dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnReset"
+            style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/reset_defaults"
+            android:textColor="@color/emerald"
+            app:strokeColor="@color/emerald_dim"
+            app:cornerRadius="14dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto" />
+
+    </LinearLayout>
+</ScrollView>

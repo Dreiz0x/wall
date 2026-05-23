@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+app/build/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.DS_Store
+captures/
+
+# Kotlin
+.kotlin/
+
+# Logs
+*.log
+
+# Generated files
+bin/
+gen/
+out/
+
+# Keystore
+*.jks
+*.keystore
+
+# OS
+Thumbs.db

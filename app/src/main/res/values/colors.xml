@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian">#FF050708</color>
+    <color name="graphite">#FF111416</color>
+    <color name="emerald">#FF1DE9A8</color>
+    <color name="emerald_dim">#FF0F8C66</color>
+    <color name="cold_white">#FFE8FFF6</color>
+    <color name="silver_dim">#FFB8C5C0</color>
+    <color name="text_main">#FFE8FFF6</color>
+    <color name="text_dim">#FF8AA39A</color>
+</resources>

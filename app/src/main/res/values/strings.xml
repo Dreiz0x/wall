@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GalanCore Live</string>
+    <string name="wallpaper_name">GalanCore — Gargantúa</string>
+    <string name="wallpaper_description">Entidad viva digital: Gargantúa, anillo verde-blanco, partículas orbitales, glifos fantasma y atmósfera cósmica.</string>
+
+    <string name="title_performance">Modo de rendimiento</string>
+    <string name="mode_low">Low (ahorro)</string>
+    <string name="mode_medium">Medium (recomendado)</string>
+    <string name="mode_ultra">Ultra (brutal)</string>
+
+    <string name="title_fps">FPS máximo</string>
+    <string name="title_particles">Cantidad de partículas</string>
+    <string name="title_orbital_speed">Velocidad orbital</string>
+    <string name="title_halo">Brillo del halo</string>
+    <string name="title_pulse">Intensidad del pulso</string>
+    <string name="title_flash">Intensidad del microflash</string>
+    <string name="title_glyph_opacity">Opacidad de glifos</string>
+    <string name="title_glyph_speed">Velocidad de glifos</string>
+    <string name="title_glyph_density">Densidad de glifos</string>
+    <string name="title_glyph_side">Lado de glifos</string>
+    <string name="title_fog">Intensidad de niebla</string>
+    <string name="title_touch">Sensibilidad al toque</string>
+
+    <string name="side_left">Izquierda</string>
+    <string name="side_right">Derecha</string>
+    <string name="side_off">Desactivado</string>
+
+    <string name="apply_wallpaper">Aplicar como fondo animado</string>
+    <string name="preview_wallpaper">Vista previa</string>
+    <string name="reset_defaults">Restablecer valores</string>
+
+    <string name="header_main">GalanCore Live Wallpaper</string>
+    <string name="subheader">Entidad viva — Gargantúa</string>
+</resources>
